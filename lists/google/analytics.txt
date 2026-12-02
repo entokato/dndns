@@ -169,7 +169,6 @@ dfareporting.googleapis.com
 dialercallinfolookup-pa.googleapis.com
 digitalassetlinks.mtls.googleapis.com
 discord-attachments-uploads-prd.storage.googleapis.com
-discover-pa.googleapis.com
 discoveryengine.googleapis.com
 dns1.googleapis.com
 doc-0g-48-docstext.googleusercontent.com
